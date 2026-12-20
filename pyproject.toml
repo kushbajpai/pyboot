@@ -1,23 +1,20 @@
 [build-system]
 requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
 
 [project]
 name = "pyboot"
 version = "0.1.0"
-authors = [{ name="Your Name", email="your@email.com" }]
+authors = [{ name="Kushagra Bajpai" }]
 description = "PyBoot - The Bootstrap for Python"
 readme = "README.md"
 dependencies = [
     "fastapi",
     "uvicorn",
-    "pydantic",
-    "sqlalchemy",
-    "pika",
-    "redis",
-    "kafka-python",
-    "tensorflow",
-    "transformers"
 ]
+
+[tool.setuptools]
+packages = ["pyboot"]
 
 [project.scripts]
 pyboot-cli = "pyboot.cli:main"
